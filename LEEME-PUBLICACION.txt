@@ -1,0 +1,7 @@
+DERMA - PAQUETE LISTO PARA PUBLICAR
+
+1. Descomprime este ZIP.
+2. Sube TODO su contenido a Netlify Drop o a tu alojamiento web.
+3. No separes index.html de la carpeta assets.
+4. Las fotos y textos incluidos en este paquete se cargarán para todos los visitantes.
+5. Para publicar nuevos cambios, abre la página publicada, realiza tus cambios y vuelve a generar este ZIP.
